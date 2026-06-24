@@ -25,7 +25,7 @@ public class PacienteService {
 
         PacienteDTO dto = new PacienteDTO();
 
-        dto.setId(paciente.getIdPaciente());
+        dto.setIdPaciente(paciente.getIdPaciente());
         dto.setNome(paciente.getNome());
         dto.setDataNascimento(paciente.getDataNascimento());
         dto.setCpf(paciente.getCpf());
